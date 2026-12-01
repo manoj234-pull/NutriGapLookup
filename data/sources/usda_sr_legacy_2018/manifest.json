@@ -1,0 +1,41 @@
+{
+  "publisher": "USDA Agricultural Research Service / FoodData Central",
+  "dataset": "SR Legacy",
+  "release": "April 2018",
+  "retrieved_date": "2026-11-03",
+  "download_url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+  "license": "Public domain / CC0 1.0",
+  "license_url": "https://fdc.nal.usda.gov/api-guide/",
+  "credit": "USDA Agricultural Research Service. FoodData Central. SR Legacy, April 2018.",
+  "archive_bytes": 6074592,
+  "sha256": "b80817294b8850530aaedf2e515c02593b1824f763a0ff356e5c2081643e6fd0",
+  "archive": "sr_legacy_csv.zip",
+  "handling": "Read compressed source tables; no extracted duplicate; historical values not current manufacturer labels.",
+  "food_count": 7793,
+  "retained_nutrients": {
+    "KCAL": [
+      1008,
+      2048,
+      2047
+    ],
+    "PROT": [
+      1003
+    ],
+    "CARB": [
+      1005
+    ],
+    "TFAT": [
+      1004
+    ],
+    "IRON": [
+      1089
+    ],
+    "FDFE": [
+      1190
+    ],
+    "VB12": [
+      1178
+    ]
+  },
+  "normalization": "CSV source amount per 100 g; units must match kcal/g/mg/ug. Missing fields remain null. No fabricated values or current-label claims."
+}

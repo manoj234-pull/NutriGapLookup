@@ -1,0 +1,56 @@
+[
+  {
+    "file": "DEMO_J.xpt",
+    "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.xpt",
+    "sha256": "c0b46e0345ea19404928656277c8b0d10b0cca348a9b2fe4fc3c67e8b7ee73ec",
+    "bytes": 3412720,
+    "retrieved_utc": "2026-11-02T03:11:46.448911+00:00",
+    "terms": "https://www.cdc.gov/nchs/policy/data-user-agreement.html",
+    "use": "Offline statistical evaluation only; not surgical validation"
+  },
+  {
+    "file": "DR1IFF_J.xpt",
+    "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DR1IFF_J.xpt",
+    "sha256": "dc0d7a563f393bd368e23b524fbfd6f98a960f3932bfa8931ca35e6dbb0b6d4f",
+    "bytes": 75735520,
+    "retrieved_utc": "2026-11-02T03:11:51.727345+00:00",
+    "terms": "https://www.cdc.gov/nchs/policy/data-user-agreement.html",
+    "use": "Offline statistical evaluation only; not surgical validation"
+  },
+  {
+    "file": "DR2IFF_J.xpt",
+    "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DR2IFF_J.xpt",
+    "sha256": "805af3e91647dc4e62aff5b3758cfb94802123f443ca6bc0e0cb2ead93e5f895",
+    "bytes": 62844480,
+    "retrieved_utc": "2026-11-02T03:11:54.944977+00:00",
+    "terms": "https://www.cdc.gov/nchs/policy/data-user-agreement.html",
+    "use": "Offline statistical evaluation only; not surgical validation"
+  },
+  {
+    "file": "DR1TOT_J.xpt",
+    "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DR1TOT_J.xpt",
+    "sha256": "390ae5205acfbcb87e0ca3d9aabd1c801b60657d3f2802ac08d5b3ed93f0af6d",
+    "bytes": 11722480,
+    "retrieved_utc": "2026-11-02T03:11:55.963907+00:00",
+    "terms": "https://www.cdc.gov/nchs/policy/data-user-agreement.html",
+    "use": "Offline statistical evaluation only; not surgical validation"
+  },
+  {
+    "file": "DR2TOT_J.xpt",
+    "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DR2TOT_J.xpt",
+    "sha256": "b73be9b0a4787e73eb831d22b356d03657ffae7d41e5713b60aaa49b828d9c1b",
+    "bytes": 5931360,
+    "retrieved_utc": "2026-11-02T03:11:56.670059+00:00",
+    "terms": "https://www.cdc.gov/nchs/policy/data-user-agreement.html",
+    "use": "Offline statistical evaluation only; not surgical validation"
+  },
+  {
+    "file": "DRXFCD_J.xpt",
+    "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DRXFCD_J.xpt",
+    "sha256": "583e6e2153af1f200388371317b3866f02ca6ab66a16c2aba7c0614bad1f9a03",
+    "bytes": 2891120,
+    "retrieved_utc": "2026-11-02T03:11:57.353549+00:00",
+    "terms": "https://www.cdc.gov/nchs/policy/data-user-agreement.html",
+    "use": "Offline statistical evaluation only; not surgical validation"
+  }
+]

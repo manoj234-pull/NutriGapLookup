@@ -1,0 +1,26 @@
+{
+  "version": "clinician-decision-applications-v1",
+  "golden_dataset_cases": 300,
+  "shared_decisions_applied": 300,
+  "repeat_clinician_questions_required": 0,
+  "micronutrient_reference_comparisons": 900,
+  "macro_mean_comparisons": 900,
+  "reference_weight_protein_benchmarks": 300,
+  "development": 150,
+  "reserved_validation": 150,
+  "reserved_agent_runs": 0,
+  "status": "complete_for_available_source_records_and_settled_shared_rules",
+  "patient_information": "Unobserved weight, supplements and eligibility remain unknown; not unanswered policy questions.",
+  "human_review_basis": "Recorded shared clinician decisions; no new individual-case sign-off fabricated.",
+  "judge_calibration": "Separate agent-output evaluation; not a prerequisite to applying already-approved dataset rules.",
+  "sources": [
+    "data/references/shared_clinician_rules.json",
+    "data/references/protein_rules.json",
+    "data/references/macro_calculation_rules.json"
+  ],
+  "frozen_artifact_hashes": {
+    "inputs.jsonl": "dfab014bed915006c008e8292190420bf7ed255b113bbec2c1b94eb5e6c85fc1",
+    "expected_answers.jsonl": "cf67afd9b322b06ca5f39ec634e0afbab7d47f558efaaa64b1f8183c714f4755",
+    "golden_dataset.csv": "f58aa288410503b14cf8681813db2e205ec87ee3553a1d234953e160e26f1115"
+  }
+}

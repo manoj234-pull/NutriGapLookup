@@ -1,0 +1,26 @@
+{
+  "version": "protein-weight-comparison-v1",
+  "checked_date": "2026-11-01",
+  "decision": "Clinician selected current measured weight as primary and guideline reference weight as separate comparison in chat on 2026-11-01.",
+  "factor_source": "https://www.canada.ca/en/health-canada/services/food-nutrition/healthy-eating/dietary-reference-intakes/tables/reference-values-macronutrients.html",
+  "factor_section": "Total Protein RDA/AI g/kg/day; footnote 31",
+  "weight_source": "https://www.canada.ca/en/health-canada/services/food-nutrition/healthy-eating/dietary-reference-intakes/tables.html",
+  "weight_section": "Reference heights and weights",
+  "source_id": "HC-MACROS",
+  "reuse": "Original calculation from selected numeric facts, with attribution. No publisher prose/table reproduction. Existing source_registry.json Health Canada restrictions apply.",
+  "credit": "Health Canada, Dietary reference intakes tables, overview and macronutrients; accessed 2026-11-01.",
+  "age_basis": "Years: inclusive lower bound, exclusive upper bound; 18-year-olds included until nineteenth birthday.",
+  "rows": [
+    {"id":"PROT-4-8","age_min":4,"age_max_exclusive":9,"sex":null,"factor_g_per_kg_per_day":0.95,"reference_weight_kg":20},
+    {"id":"PROT-9-13-M","age_min":9,"age_max_exclusive":14,"sex":"male","factor_g_per_kg_per_day":0.95,"reference_weight_kg":36},
+    {"id":"PROT-9-13-F","age_min":9,"age_max_exclusive":14,"sex":"female","factor_g_per_kg_per_day":0.95,"reference_weight_kg":37},
+    {"id":"PROT-14-18-M","age_min":14,"age_max_exclusive":19,"sex":"male","factor_g_per_kg_per_day":0.85,"reference_weight_kg":61},
+    {"id":"PROT-14-18-F","age_min":14,"age_max_exclusive":19,"sex":"female","factor_g_per_kg_per_day":0.85,"reference_weight_kg":54}
+  ],
+  "limitations": [
+    "General dietary reference calculation, not a surgery-specific requirement or recovery prediction.",
+    "Calculated reference-weight result may differ from the source's rounded g/day column. Preserve the explicit multiplication; do not silently replace it with that column.",
+    "Caller must establish eligibility and relevant clinical context before applying this arithmetic tool. No surgical eligibility is inferred from NHANES.",
+    "No clinical gold approval or approval of other nutrient targets follows from this weight-rule implementation."
+  ]
+}

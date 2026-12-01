@@ -1,0 +1,22 @@
+{
+  "publisher": "USDA Agricultural Research Service / FoodData Central",
+  "dataset": "Survey Foods (FNDDS 2017-2018)",
+  "release": "October 2021 download; dietary cycle 2017-2018",
+  "retrieved_date": "2026-11-04",
+  "download_url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_survey_food_json_2021-10-28.zip",
+  "download_page": "https://fdc.nal.usda.gov/download-datasets/",
+  "license": "Public domain / CC0 1.0",
+  "license_url": "https://fdc.nal.usda.gov/api-guide/",
+  "credit": "USDA Agricultural Research Service. FoodData Central. FNDDS 2017-2018, October 2021 download.",
+  "intended_use": "Food composition lookup and offline statistical replay of the existing NHANES 300 cases. No surgical histories or diagnoses inferred.",
+  "restrictions": "Credit USDA; preserve release and source IDs. Food facts are reusable under CC0. NHANES participant records separately retain NCHS statistical-use restrictions.",
+  "handling": "Read the compressed JSON in memory; no extracted duplicate. foodCode is the official NHANES/FNDDS mapping, distinct from fdcId. Per-100-g values are not necessarily identical to rounded survey contributions; retain and report disagreements.",
+  "archive": "survey_food_json.zip",
+  "member": "FoodData_Central_survey_food_json_2021-10-28.json",
+  "archive_bytes": 4362736,
+  "sha256": "de6ea4730a71c57421c2d32b13d67b132eb5f5dbb7b6ddf651c5d2b7d47753ec",
+  "food_count": 7083,
+  "basis": "per 100 g",
+  "cycle_start": "1/1/2017",
+  "cycle_end": "12/31/2018"
+}

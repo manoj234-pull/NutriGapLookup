@@ -1,0 +1,30 @@
+{
+  "version": "nhanes-300-v1",
+  "case_count": 300,
+  "development": 150,
+  "reserved_validation": 150,
+  "status": "frozen_offline_partial_assessment_evaluation_set",
+  "clinical_gold": false,
+  "individual_case_approvals": 0,
+  "scope": "Real dietary inputs with rule-derived expected partial assessments; not complete clinical/surgical workflow gold.",
+  "validation_note": "Reserved before agent execution. Previously prepared in review workbook; no claim of never-human-exposed validation.",
+  "coverage": {
+    "partial_assessments": 300,
+    "complete_assessments": 0,
+    "conversational_router_cases": 0,
+    "surgical_outcomes": 0
+  },
+  "tool_contract": "calculate_totals denotes existing standalone tool; no MCP execution asserted. Full tool selection scoring requires later contract integration.",
+  "source_hashes": {
+    "data\\reviews\\master_300\\inputs.jsonl": "dfab014bed915006c008e8292190420bf7ed255b113bbec2c1b94eb5e6c85fc1",
+    "data\\reviews\\master_300\\expected_answers.jsonl": "ad8b22403c5ecb595dd37efba47d87d12cfedfabf12ad383681239af82b64fc2",
+    "data\\references\\target_candidates.json": "ae3fb3b8d063dd549b7c6e65f06aa8fef9220f16f76e4065cffdaf54197caf46",
+    "data\\reviews\\nhanes_batch_01\\reference_approvals.json": "98c0b5234186ccef8e2b1a21cad1fdc2fb777d9661d154fd8c9c0fff560a902d",
+    "data\\reviews\\nhanes_batch_01\\CLINICIAN_DECISIONS.md": "954375cf3904d1aea3741e167342814bffd52df85d056a5d2b90ed12d0aabdf9"
+  },
+  "artifact_hashes": {
+    "expected_answers.jsonl": "cf67afd9b322b06ca5f39ec634e0afbab7d47f558efaaa64b1f8183c714f4755",
+    "golden_dataset.csv": "f58aa288410503b14cf8681813db2e205ec87ee3553a1d234953e160e26f1115",
+    "inputs.jsonl": "dfab014bed915006c008e8292190420bf7ed255b113bbec2c1b94eb5e6c85fc1"
+  }
+}

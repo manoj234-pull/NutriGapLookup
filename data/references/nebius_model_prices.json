@@ -1,0 +1,15 @@
+{
+  "source": "https://tokenfactory.nebius.com/api/public/models_info",
+  "access_date": "2026-11-01",
+  "unit": "USD per million tokens",
+  "models": {
+    "openai/gpt-oss-120b": {
+      "input": 0.15,
+      "output": 0.6
+    },
+    "Qwen/Qwen3-30B-A3B-Instruct-2507": {
+      "input": 0.1,
+      "output": 0.3
+    }
+  }
+}

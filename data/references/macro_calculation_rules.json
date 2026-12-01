@@ -1,0 +1,13 @@
+{
+  "version": "recorded-food-macro-percent-v1",
+  "checked_date": "2026-11-01",
+  "formula": "recorded grams * general kcal per gram / recorded food kcal * 100",
+  "kcal_per_gram": {"CARB": 4, "PROT": 4, "TFAT": 9},
+  "conversion_source": "https://www.nal.usda.gov/programs/fnic",
+  "conversion_section": "FAQ: calories in one gram of fat, carbohydrate, or protein",
+  "terms_url": "https://www.usda.gov/about-usda/policies-and-links",
+  "intended_use": "Original arithmetic using three numeric conversion facts; no article text, graphics, DRI database or calculator imported.",
+  "credit": "USDA National Agricultural Library, Food and Nutrition Information Center, accessed 2026-11-01.",
+  "limitations": "Approximate general-factor shares of recorded food energy, not individualized energy requirements. Shares may not sum to 100 because food-specific energy factors, other energy sources and rounding differ. Do not normalize away the discrepancy.",
+  "reference_rules": "data/references/target_candidates.json: clinician-selected AMDR rows REF-009, REF-010 and REF-011"
+}

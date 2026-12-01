@@ -1,0 +1,32 @@
+{
+  "version": "food-entry-source-v1",
+  "source_participants": 300,
+  "recorded_days": 564,
+  "food_entries": 7157,
+  "purpose": "Additional food-entry evaluation view of the same 300 real master cases, not 300 new patients.",
+  "input_boundary": "Only food ID, recorded amount, unit and row identity enter save_day. No nutrient answers enter application inputs.",
+  "answer_basis": "Independent Decimal arithmetic from pinned raw USDA per-100-g data; survey contributions and published daily totals retained separately.",
+  "limits": [
+    "No invented missing day, measured weight, supplements or surgical eligibility.",
+    "Temporary diary dates are execution metadata, not observed NHANES dates.",
+    "Food IDs are explicit selections. Search ranking and browser clicks need separate checks.",
+    "This run measures deterministic entry and comparison code, not LLM interpretation or clinical correctness."
+  ],
+  "lesson_evidence": {
+    "handout": "Part 1: user-outcome metrics; Part 2: numeric and trajectory evaluators; Part 3: known answers before scoring; same cases for comparisons.",
+    "session_1": "Transcript 02:18:11-02:18:45; routing_agent_evals.ipynb cell 19 passes USER_INPUT only, then compares TARGET_INTENT; Routing Agent Evals.xlsx sheet 1_Golden Dataset separates these columns.",
+    "session_2": "Transcript 00:42:11-00:42:55 requires checking parameters and tool responses; RAG_Evals.ipynb cells 16/18 separate read-only gold and actual answers. Cell 25 tool-name F1 does not check arguments; do not copy that limitation.",
+    "adaptation": "Run selected ID/quantity through the real manual-save controller, check each saved food before totals, then compare daily totals and selected reference gaps.",
+    "next_gate": "Inspect actual mismatches; change one demonstrated fault and rerun the identical frozen inputs. No new clinical questions for existing rules."
+  },
+  "files": {
+    "inputs.jsonl": "61a8840c6a810ec4bb5886c0ab339361d7789a857bf51b01455fdc18891b7b95",
+    "expected_answers.jsonl": "4df12fcdfec091b6a71ce54ee555637037ada5559d72b0d7cf714f85667a78dc"
+  },
+  "sources": {
+    "data\\golden\\nhanes_300_v1\\inputs.jsonl": "dfab014bed915006c008e8292190420bf7ed255b113bbec2c1b94eb5e6c85fc1",
+    "data\\golden\\nhanes_300_v1\\expected_answers.jsonl": "cf67afd9b322b06ca5f39ec634e0afbab7d47f558efaaa64b1f8183c714f4755",
+    "data\\sources\\usda_fndds_2017_2018\\manifest.json": "769a0857a929fc72de2d9d359c4b3662bc6ad42b6d533eebea554f996446c888",
+    "data\\sources\\usda_fndds_2017_2018\\survey_food_json.zip": "de6ea4730a71c57421c2d32b13d67b132eb5f5dbb7b6ddf651c5d2b7d47753ec"
+  }
+}

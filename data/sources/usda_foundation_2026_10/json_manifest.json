@@ -1,0 +1,21 @@
+{
+  "source": "USDA FoodData Central",
+  "dataset": "Foundation Foods",
+  "release": "October 2026",
+  "retrieved_date": "2026-10-31",
+  "download_url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_json_2026-10-29.zip",
+  "license": "CC0 1.0 / public domain",
+  "license_url": "https://fdc.nal.usda.gov/api-guide/",
+  "archive_bytes": 696866,
+  "sha256": "dd414cc9f1a132626bad354ef6655972c78b44aff14f16114dc899708663c579",
+  "member": "FoodData_Central_foundation_food_json_2026-10-29.json",
+  "food_count": 424,
+  "nutrient_records": 22138,
+  "records_missing_amount": 30,
+  "records_missing_unit": 0,
+  "invalid_numeric_amounts": 0,
+  "foods_with_portions": 291,
+  "integrity": "ZIP CRC and JSON parsing passed; food IDs unique; all foods have descriptions and nutrient records",
+  "status": "Selected raw food composition source; structural inspection only, not yet app-integrated or clinical gold",
+  "handling": "Preserve missing values as unknown; no patient records or clinical targets supplied. Retain source IDs and derivations. Archive read in memory to avoid an extracted duplicate."
+}

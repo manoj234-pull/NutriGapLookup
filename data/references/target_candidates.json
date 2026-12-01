@@ -1,0 +1,577 @@
+{
+  "purpose": "Reference/method selections with recorded approvals; runtime activation and individual gold reviews remain separate.",
+  "candidates": [
+    {
+      "nutrient": "vitamin_b12",
+      "age_min_years": 4,
+      "age_max_years": 8,
+      "life_stage": "nonpregnant_nonlactating",
+      "reference_type": "RDA",
+      "value": 1.2,
+      "unit": "mcg/day",
+      "source_url": "https://ods.od.nih.gov/factsheets/VitaminB12-HealthProfessional/",
+      "candidate_id": "REF-001",
+      "status": "reference_selection_approved_runtime_not_enabled",
+      "enabled": false,
+      "clinical_review": "approved_reference_selection_in_chat",
+      "reuse_clearance": "public_reference_facts_only_no_modified_fact_sheet",
+      "checked_date": "2026-10-31",
+      "age_rule": "Completed-year bands; maximum 18 means before nineteenth birthday. Confirm pilot interpretation.",
+      "source_id": "NIH-VITAMIN_B12",
+      "reviewer_decisions": [
+        {
+          "reviewer_id": null,
+          "reviewer_role": "clinician",
+          "decision": "approve_for_study",
+          "date": "2026-11-01",
+          "verbatim_answer": "Yes.",
+          "record": "data/reviews/nhanes_batch_01/reference_approvals.json"
+        }
+      ],
+      "source_family_accepted": true
+    },
+    {
+      "nutrient": "vitamin_b12",
+      "age_min_years": 9,
+      "age_max_years": 13,
+      "life_stage": "nonpregnant_nonlactating",
+      "reference_type": "RDA",
+      "value": 1.8,
+      "unit": "mcg/day",
+      "source_url": "https://ods.od.nih.gov/factsheets/VitaminB12-HealthProfessional/",
+      "candidate_id": "REF-002",
+      "status": "reference_selection_approved_runtime_not_enabled",
+      "enabled": false,
+      "clinical_review": "approved_reference_selection_in_chat",
+      "reuse_clearance": "public_reference_facts_only_no_modified_fact_sheet",
+      "checked_date": "2026-10-31",
+      "age_rule": "Completed-year bands; maximum 18 means before nineteenth birthday. Confirm pilot interpretation.",
+      "source_id": "NIH-VITAMIN_B12",
+      "reviewer_decisions": [
+        {
+          "reviewer_id": null,
+          "reviewer_role": "clinician",
+          "decision": "approve_for_study",
+          "date": "2026-11-01",
+          "verbatim_answer": "Yes.",
+          "record": "data/reviews/nhanes_batch_01/reference_approvals.json"
+        }
+      ],
+      "source_family_accepted": true
+    },
+    {
+      "nutrient": "vitamin_b12",
+      "age_min_years": 14,
+      "age_max_years": 18,
+      "life_stage": "nonpregnant_nonlactating",
+      "reference_type": "RDA",
+      "value": 2.4,
+      "unit": "mcg/day",
+      "source_url": "https://ods.od.nih.gov/factsheets/VitaminB12-HealthProfessional/",
+      "candidate_id": "REF-003",
+      "status": "reference_selection_approved_runtime_not_enabled",
+      "enabled": false,
+      "clinical_review": "approved_reference_selection_in_chat",
+      "reuse_clearance": "public_reference_facts_only_no_modified_fact_sheet",
+      "checked_date": "2026-10-31",
+      "age_rule": "Completed-year bands; maximum 18 means before nineteenth birthday. Confirm pilot interpretation.",
+      "source_id": "NIH-VITAMIN_B12",
+      "reviewer_decisions": [
+        {
+          "reviewer_id": null,
+          "reviewer_role": "clinician",
+          "decision": "approve_for_study",
+          "date": "2026-11-01",
+          "verbatim_answer": "Yes.",
+          "record": "data/reviews/nhanes_batch_01/reference_approvals.json"
+        }
+      ],
+      "source_family_accepted": true
+    },
+    {
+      "nutrient": "folate",
+      "age_min_years": 4,
+      "age_max_years": 8,
+      "life_stage": "nonpregnant_nonlactating",
+      "reference_type": "RDA",
+      "value": 200,
+      "unit": "mcg DFE/day",
+      "source_url": "https://ods.od.nih.gov/factsheets/Folate-HealthProfessional/",
+      "candidate_id": "REF-004",
+      "status": "reference_selection_approved_runtime_not_enabled",
+      "enabled": false,
+      "clinical_review": "approved_reference_selection_in_chat",
+      "reuse_clearance": "public_reference_facts_only_no_modified_fact_sheet",
+      "checked_date": "2026-10-31",
+      "age_rule": "Completed-year bands; maximum 18 means before nineteenth birthday. Confirm pilot interpretation.",
+      "source_id": "NIH-FOLATE",
+      "reviewer_decisions": [
+        {
+          "reviewer_id": null,
+          "reviewer_role": "clinician",
+          "decision": "approve_for_study",
+          "date": "2026-11-01",
+          "verbatim_answer": "Yes.",
+          "record": "data/reviews/nhanes_batch_01/reference_approvals.json"
+        }
+      ],
+      "source_family_accepted": true
+    },
+    {
+      "nutrient": "folate",
+      "age_min_years": 9,
+      "age_max_years": 13,
+      "life_stage": "nonpregnant_nonlactating",
+      "reference_type": "RDA",
+      "value": 300,
+      "unit": "mcg DFE/day",
+      "source_url": "https://ods.od.nih.gov/factsheets/Folate-HealthProfessional/",
+      "candidate_id": "REF-005",
+      "status": "reference_selection_approved_runtime_not_enabled",
+      "enabled": false,
+      "clinical_review": "approved_reference_selection_in_chat",
+      "reuse_clearance": "public_reference_facts_only_no_modified_fact_sheet",
+      "checked_date": "2026-10-31",
+      "age_rule": "Completed-year bands; maximum 18 means before nineteenth birthday. Confirm pilot interpretation.",
+      "source_id": "NIH-FOLATE",
+      "reviewer_decisions": [
+        {
+          "reviewer_id": null,
+          "reviewer_role": "clinician",
+          "decision": "approve_for_study",
+          "date": "2026-11-01",
+          "verbatim_answer": "Yes.",
+          "record": "data/reviews/nhanes_batch_01/reference_approvals.json"
+        }
+      ],
+      "source_family_accepted": true
+    },
+    {
+      "nutrient": "folate",
+      "age_min_years": 14,
+      "age_max_years": 18,
+      "life_stage": "nonpregnant_nonlactating",
+      "reference_type": "RDA",
+      "value": 400,
+      "unit": "mcg DFE/day",
+      "source_url": "https://ods.od.nih.gov/factsheets/Folate-HealthProfessional/",
+      "candidate_id": "REF-006",
+      "status": "reference_selection_approved_runtime_not_enabled",
+      "enabled": false,
+      "clinical_review": "approved_reference_selection_in_chat",
+      "reuse_clearance": "public_reference_facts_only_no_modified_fact_sheet",
+      "checked_date": "2026-10-31",
+      "age_rule": "Completed-year bands; maximum 18 means before nineteenth birthday. Confirm pilot interpretation.",
+      "source_id": "NIH-FOLATE",
+      "reviewer_decisions": [
+        {
+          "reviewer_id": null,
+          "reviewer_role": "clinician",
+          "decision": "approve_for_study",
+          "date": "2026-11-01",
+          "verbatim_answer": "Yes.",
+          "record": "data/reviews/nhanes_batch_01/reference_approvals.json"
+        }
+      ],
+      "source_family_accepted": true
+    },
+    {
+      "nutrient": "iron",
+      "age_min_years": 4,
+      "age_max_years": 8,
+      "life_stage": "nonpregnant_nonlactating",
+      "reference_type": "recommended_daily_amount",
+      "value": 10,
+      "unit": "mg/day",
+      "source_url": "https://ods.od.nih.gov/factsheets/iron-consumer/",
+      "candidate_id": "REF-007",
+      "status": "reference_selection_approved_runtime_not_enabled",
+      "enabled": false,
+      "clinical_review": "approved_reference_selection_in_chat",
+      "reuse_clearance": "public_reference_facts_only_no_modified_fact_sheet",
+      "checked_date": "2026-10-31",
+      "age_rule": "Completed-year bands; maximum 18 means before nineteenth birthday. Confirm pilot interpretation.",
+      "source_id": "NIH-IRON",
+      "reviewer_decisions": [
+        {
+          "reviewer_id": null,
+          "reviewer_role": "clinician",
+          "decision": "approve_for_study",
+          "date": "2026-11-01",
+          "verbatim_answer": "Yes.",
+          "record": "data/reviews/nhanes_batch_01/reference_approvals.json"
+        }
+      ],
+      "source_family_accepted": true
+    },
+    {
+      "nutrient": "iron",
+      "age_min_years": 9,
+      "age_max_years": 13,
+      "life_stage": "nonpregnant_nonlactating",
+      "reference_type": "recommended_daily_amount",
+      "value": 8,
+      "unit": "mg/day",
+      "source_url": "https://ods.od.nih.gov/factsheets/iron-consumer/",
+      "candidate_id": "REF-008",
+      "status": "reference_selection_approved_runtime_not_enabled",
+      "enabled": false,
+      "clinical_review": "approved_reference_selection_in_chat",
+      "reuse_clearance": "public_reference_facts_only_no_modified_fact_sheet",
+      "checked_date": "2026-10-31",
+      "age_rule": "Completed-year bands; maximum 18 means before nineteenth birthday. Confirm pilot interpretation.",
+      "source_id": "NIH-IRON",
+      "reviewer_decisions": [
+        {
+          "reviewer_id": null,
+          "reviewer_role": "clinician",
+          "decision": "approve_for_study",
+          "date": "2026-11-01",
+          "verbatim_answer": "Yes.",
+          "record": "data/reviews/nhanes_batch_01/reference_approvals.json"
+        }
+      ],
+      "source_family_accepted": true
+    },
+    {
+      "nutrient": "carbohydrate",
+      "age_min_years": 4,
+      "age_max_years": 18,
+      "reference_type": "AMDR",
+      "lower": 45,
+      "upper": 65,
+      "unit": "percent_energy",
+      "source_url": "https://www.dietaryguidelines.gov/sites/default/files/2020-12/Dietary_Guidelines_for_Americans_2020-2025.pdf",
+      "candidate_id": "REF-009",
+      "status": "reference_selection_approved_runtime_not_enabled",
+      "enabled": false,
+      "clinical_review": "approved_reference_selection_in_chat",
+      "reuse_clearance": "public_domain_information_credit_USDA_HHS; clinical_review_pending",
+      "checked_date": "2026-10-31",
+      "age_rule": "Completed-year bands; maximum 18 means before nineteenth birthday. Confirm pilot interpretation.",
+      "source_id": "USDA-HHS-DGA2020",
+      "reviewer_decisions": [
+        {
+          "reviewer_id": null,
+          "reviewer_role": "clinician",
+          "decision": "approve_for_study",
+          "date": "2026-11-01",
+          "verbatim_answer": "option a",
+          "record": "data/reviews/nhanes_batch_01/reference_approvals.json"
+        }
+      ],
+      "source_family_accepted": true
+    },
+    {
+      "nutrient": "protein",
+      "age_min_years": 4,
+      "age_max_years": 18,
+      "reference_type": "AMDR",
+      "lower": 10,
+      "upper": 30,
+      "unit": "percent_energy",
+      "source_url": "https://www.dietaryguidelines.gov/sites/default/files/2020-12/Dietary_Guidelines_for_Americans_2020-2025.pdf",
+      "candidate_id": "REF-010",
+      "status": "reference_selection_approved_runtime_not_enabled",
+      "enabled": false,
+      "clinical_review": "approved_reference_selection_in_chat",
+      "reuse_clearance": "public_domain_information_credit_USDA_HHS; clinical_review_pending",
+      "checked_date": "2026-10-31",
+      "age_rule": "Completed-year bands; maximum 18 means before nineteenth birthday. Confirm pilot interpretation.",
+      "source_id": "USDA-HHS-DGA2020",
+      "reviewer_decisions": [
+        {
+          "reviewer_id": null,
+          "reviewer_role": "clinician",
+          "decision": "approve_for_study",
+          "date": "2026-11-01",
+          "verbatim_answer": "option a",
+          "record": "data/reviews/nhanes_batch_01/reference_approvals.json"
+        }
+      ],
+      "source_family_accepted": true
+    },
+    {
+      "nutrient": "fat",
+      "age_min_years": 4,
+      "age_max_years": 18,
+      "reference_type": "AMDR",
+      "lower": 25,
+      "upper": 35,
+      "unit": "percent_energy",
+      "source_url": "https://www.dietaryguidelines.gov/sites/default/files/2020-12/Dietary_Guidelines_for_Americans_2020-2025.pdf",
+      "candidate_id": "REF-011",
+      "status": "reference_selection_approved_runtime_not_enabled",
+      "enabled": false,
+      "clinical_review": "approved_reference_selection_in_chat",
+      "reuse_clearance": "public_domain_information_credit_USDA_HHS; clinical_review_pending",
+      "checked_date": "2026-10-31",
+      "age_rule": "Completed-year bands; maximum 18 means before nineteenth birthday. Confirm pilot interpretation.",
+      "source_id": "USDA-HHS-DGA2020",
+      "reviewer_decisions": [
+        {
+          "reviewer_id": null,
+          "reviewer_role": "clinician",
+          "decision": "approve_for_study",
+          "date": "2026-11-01",
+          "verbatim_answer": "option a",
+          "record": "data/reviews/nhanes_batch_01/reference_approvals.json"
+        }
+      ],
+      "source_family_accepted": true
+    },
+    {
+      "nutrient": "iron",
+      "age_min_years": 14,
+      "age_max_years": 18,
+      "sex": "male",
+      "life_stage": "nonpregnant_nonlactating",
+      "reference_type": "recommended_daily_amount",
+      "value": 11,
+      "unit": "mg/day",
+      "source_url": "https://ods.od.nih.gov/factsheets/iron-consumer/",
+      "candidate_id": "REF-012",
+      "status": "reference_selection_approved_runtime_not_enabled",
+      "enabled": false,
+      "clinical_review": "approved_reference_selection_in_chat",
+      "reuse_clearance": "public_reference_facts_only_no_modified_fact_sheet",
+      "checked_date": "2026-10-31",
+      "age_rule": "Completed-year bands; maximum 18 means before nineteenth birthday. Confirm pilot interpretation.",
+      "source_id": "NIH-IRON",
+      "reviewer_decisions": [
+        {
+          "reviewer_id": null,
+          "reviewer_role": "clinician",
+          "decision": "approve_for_study",
+          "date": "2026-11-01",
+          "verbatim_answer": "Yes.",
+          "record": "data/reviews/nhanes_batch_01/reference_approvals.json"
+        }
+      ],
+      "source_family_accepted": true
+    },
+    {
+      "nutrient": "iron",
+      "age_min_years": 14,
+      "age_max_years": 18,
+      "sex": "female",
+      "life_stage": "nonpregnant_nonlactating",
+      "reference_type": "recommended_daily_amount",
+      "value": 15,
+      "unit": "mg/day",
+      "source_url": "https://ods.od.nih.gov/factsheets/iron-consumer/",
+      "candidate_id": "REF-013",
+      "status": "reference_selection_approved_runtime_not_enabled",
+      "enabled": false,
+      "clinical_review": "approved_reference_selection_in_chat",
+      "reuse_clearance": "public_reference_facts_only_no_modified_fact_sheet",
+      "checked_date": "2026-10-31",
+      "age_rule": "Completed-year bands; maximum 18 means before nineteenth birthday. Confirm pilot interpretation.",
+      "source_id": "NIH-IRON",
+      "reviewer_decisions": [
+        {
+          "reviewer_id": null,
+          "reviewer_role": "clinician",
+          "decision": "approve_for_study",
+          "date": "2026-11-01",
+          "verbatim_answer": "Yes.",
+          "record": "data/reviews/nhanes_batch_01/reference_approvals.json"
+        }
+      ],
+      "source_family_accepted": true
+    },
+    {
+      "nutrient": "protein_quantity",
+      "age_min_years": 4,
+      "age_max_years": 8,
+      "sex": "both_source_categories",
+      "life_stage": "nonpregnant_nonlactating",
+      "reference_type": "RDA",
+      "value": 0.95,
+      "unit": "g/kg/day",
+      "source_url": "https://www.canada.ca/en/health-canada/services/food-nutrition/healthy-eating/dietary-reference-intakes/tables/reference-values-macronutrients.html",
+      "source_section": "Reference values table, RDA/AI g/kg/day column",
+      "required_input": [
+        "current_measured_weight_kg",
+        "guideline_reference_weight_kg"
+      ],
+      "interpretation": "Use current measured weight for the patient target and the applicable guideline reference weight for a separately labeled comparison. Do not average or replace either calculation.",
+      "candidate_id": "REF-014",
+      "status": "research_candidate_only",
+      "enabled": false,
+      "clinical_review": "pending_clinician_review",
+      "reuse_clearance": "independent_numeric_facts_or_mathematical_method_only; no_publisher_content_copy; clinical_review_pending",
+      "checked_date": "2026-10-31",
+      "age_rule": "Completed-year bands; maximum 18 means before nineteenth birthday. Confirm pilot interpretation.",
+      "source_id": "HC-MACROS",
+      "reviewer_decisions": [
+        {
+          "reviewer_id": null,
+          "decision": "pending",
+          "date": null,
+          "notes": null
+        }
+      ],
+      "source_family_accepted": true,
+      "weight_basis_decision": {
+        "status": "weight_basis_approved_in_clinician_chat",
+        "date": "2026-11-01",
+        "primary_weight": "current_measured_weight_kg",
+        "comparison_weight": "guideline_reference_weight_kg",
+        "primary_calculation": "age_applicable_g_per_kg_per_day * current_measured_weight_kg",
+        "comparison_calculation": "age_applicable_g_per_kg_per_day * guideline_reference_weight_kg",
+        "display": "Show both labeled targets side by side. Do not average them or substitute one silently.",
+        "reference_weight_provenance": "Use the applicable guideline age/sex reference and preserve its source; never invent a reference weight.",
+        "reviewer_name": null,
+        "scope": "Weight selection rule only; not blanket approval of every candidate value or clinical case."
+      }
+    },
+    {
+      "nutrient": "protein_quantity",
+      "age_min_years": 9,
+      "age_max_years": 13,
+      "sex": "both_source_categories",
+      "life_stage": "nonpregnant_nonlactating",
+      "reference_type": "RDA",
+      "value": 0.95,
+      "unit": "g/kg/day",
+      "source_url": "https://www.canada.ca/en/health-canada/services/food-nutrition/healthy-eating/dietary-reference-intakes/tables/reference-values-macronutrients.html",
+      "source_section": "Reference values table, RDA/AI g/kg/day column",
+      "required_input": [
+        "current_measured_weight_kg",
+        "guideline_reference_weight_kg"
+      ],
+      "interpretation": "Use current measured weight for the patient target and the applicable guideline reference weight for a separately labeled comparison. Do not average or replace either calculation.",
+      "candidate_id": "REF-015",
+      "status": "research_candidate_only",
+      "enabled": false,
+      "clinical_review": "pending_clinician_review",
+      "reuse_clearance": "independent_numeric_facts_or_mathematical_method_only; no_publisher_content_copy; clinical_review_pending",
+      "checked_date": "2026-10-31",
+      "age_rule": "Completed-year bands; maximum 18 means before nineteenth birthday. Confirm pilot interpretation.",
+      "source_id": "HC-MACROS",
+      "reviewer_decisions": [
+        {
+          "reviewer_id": null,
+          "decision": "pending",
+          "date": null,
+          "notes": null
+        }
+      ],
+      "source_family_accepted": true,
+      "weight_basis_decision": {
+        "status": "weight_basis_approved_in_clinician_chat",
+        "date": "2026-11-01",
+        "primary_weight": "current_measured_weight_kg",
+        "comparison_weight": "guideline_reference_weight_kg",
+        "primary_calculation": "age_applicable_g_per_kg_per_day * current_measured_weight_kg",
+        "comparison_calculation": "age_applicable_g_per_kg_per_day * guideline_reference_weight_kg",
+        "display": "Show both labeled targets side by side. Do not average them or substitute one silently.",
+        "reference_weight_provenance": "Use the applicable guideline age/sex reference and preserve its source; never invent a reference weight.",
+        "reviewer_name": null,
+        "scope": "Weight selection rule only; not blanket approval of every candidate value or clinical case."
+      }
+    },
+    {
+      "nutrient": "protein_quantity",
+      "age_min_years": 14,
+      "age_max_years": 18,
+      "sex": "both_source_categories",
+      "life_stage": "nonpregnant_nonlactating",
+      "reference_type": "RDA",
+      "value": 0.85,
+      "unit": "g/kg/day",
+      "source_url": "https://www.canada.ca/en/health-canada/services/food-nutrition/healthy-eating/dietary-reference-intakes/tables/reference-values-macronutrients.html",
+      "source_section": "Reference values table, RDA/AI g/kg/day column",
+      "required_input": [
+        "current_measured_weight_kg",
+        "guideline_reference_weight_kg"
+      ],
+      "interpretation": "Use current measured weight for the patient target and the applicable guideline reference weight for a separately labeled comparison. Do not average or replace either calculation.",
+      "candidate_id": "REF-016",
+      "status": "research_candidate_only",
+      "enabled": false,
+      "clinical_review": "pending_clinician_review",
+      "reuse_clearance": "independent_numeric_facts_or_mathematical_method_only; no_publisher_content_copy; clinical_review_pending",
+      "checked_date": "2026-10-31",
+      "age_rule": "Completed-year bands; maximum 18 means before nineteenth birthday. Confirm pilot interpretation.",
+      "source_id": "HC-MACROS",
+      "reviewer_decisions": [
+        {
+          "reviewer_id": null,
+          "decision": "pending",
+          "date": null,
+          "notes": null
+        }
+      ],
+      "source_family_accepted": true,
+      "weight_basis_decision": {
+        "status": "weight_basis_approved_in_clinician_chat",
+        "date": "2026-11-01",
+        "primary_weight": "current_measured_weight_kg",
+        "comparison_weight": "guideline_reference_weight_kg",
+        "primary_calculation": "age_applicable_g_per_kg_per_day * current_measured_weight_kg",
+        "comparison_calculation": "age_applicable_g_per_kg_per_day * guideline_reference_weight_kg",
+        "display": "Show both labeled targets side by side. Do not average them or substitute one silently.",
+        "reference_weight_provenance": "Use the applicable guideline age/sex reference and preserve its source; never invent a reference weight.",
+        "reviewer_name": null,
+        "scope": "Weight selection rule only; not blanket approval of every candidate value or clinical case."
+      }
+    },
+    {
+      "nutrient": "energy",
+      "age_min_years": 4,
+      "age_max_years": 18,
+      "reference_type": "EER_equation",
+      "value": null,
+      "unit": "kcal/day",
+      "source_url": "https://www.canada.ca/en/health-canada/services/food-nutrition/healthy-eating/dietary-reference-intakes/tables/equations-estimate-energy-requirement.html",
+      "source_section": "Children and adolescents 3 to 18 years; age 4 to <9, 9 to <14, 14 to <19 branches",
+      "method": "2023 DRI Estimated Energy Requirement; select sex, age band and physical activity equation, including age/sex growth term",
+      "primary_reference": "https://www.nationalacademies.org/read/26818/chapter/2",
+      "required_input": [
+        "age_years_fractional",
+        "source_sex_category",
+        "height_cm",
+        "weight_kg",
+        "clinician_assigned_activity_category",
+        "life_stage"
+      ],
+      "activity_categories": [
+        "inactive",
+        "low_active",
+        "active",
+        "very_active"
+      ],
+      "interpretation": "Point estimate, not a universal normal range; no default activity, surgical multiplier, arbitrary +/- tolerance or low/high range across activity categories.",
+      "implementation_status": "method identified; no equation code or copied coefficient table enabled",
+      "candidate_id": "REF-017",
+      "status": "reference_selection_approved_runtime_not_enabled",
+      "enabled": false,
+      "clinical_review": "approved_reference_selection_in_chat",
+      "reuse_clearance": "independent_numeric_facts_or_mathematical_method_only; no_publisher_content_copy; clinical_review_pending",
+      "checked_date": "2026-10-31",
+      "age_rule": "Completed-year bands; maximum 18 means before nineteenth birthday. Confirm pilot interpretation.",
+      "source_id": "HC-ENERGY",
+      "reviewer_decisions": [
+        {
+          "reviewer_id": null,
+          "reviewer_role": "clinician",
+          "decision": "approve_for_study",
+          "date": "2026-11-01",
+          "verbatim_answer": "Yes, you may.",
+          "record": "data/reviews/nhanes_batch_01/reference_approvals.json"
+        }
+      ],
+      "source_family_accepted": true
+    }
+  ],
+  "unresolved": [
+    "Apply existing special-nutrition exclusion; pregnancy/lactation targets are outside pilot. Confirm source eligibility, not the settled policy.",
+    "Publisher content and code must not be copied; any intended integration/redistribution must meet source-specific terms",
+    "Implement and validate approved calculations before runtime activation; retain source reuse restrictions.",
+    "Verify real-case inputs and clinical applicability; reference selection is not case approval."
+  ],
+  "version": "review-v3-reference-approvals",
+  "source_family_acceptance": "NIH/DRI sources accepted by owner relaying clinician on 2026-10-31, subject to free/public permitted reuse"
+}

@@ -1,0 +1,128 @@
+{
+  "version": "shared-clinician-rules-v1",
+  "recorded_date": "2026-11-01",
+  "scope": "Shared study rules already answered; applies across applicable master cases, not individual clinical sign-off.",
+  "decisions": [
+    {
+      "id": "CLIN-01",
+      "question": "Response after the recorded-day B12 comparison",
+      "answer": "Instead of saying it does not establish a deficiency or show that recovery will be affected, prompt it to look to see if there are more food records to fill the gap."
+    },
+    {
+      "id": "CLIN-02",
+      "question": "Food only versus food plus supplements",
+      "answer": "Food + supplements. It should be an overall assessment."
+    },
+    {
+      "id": "CLIN-03",
+      "question": "Average across days, individual days, or both",
+      "answer": "Both"
+    },
+    {
+      "id": "CLIN-04",
+      "question": "Missing supplement details: A = show food totals and ask for details before completing assessment",
+      "answer": "Option A"
+    },
+    {
+      "id": "CLIN-05",
+      "question": "Average meets target but individual days do not: A = report both average and days below reference",
+      "answer": "Option A"
+    },
+    {
+      "id": "CLIN-06",
+      "question": "Supplement consumption unconfirmed",
+      "answer": "Market is unconfirmed, and leave it out of the calculated total."
+    },
+    {
+      "id": "CLIN-07",
+      "question": "Exceeds applicable upper intake limit",
+      "answer": "Okay. Market as \"exceeds applicable upper intake limit\" and ask for further details."
+    },
+    {
+      "id": "CLIN-08",
+      "question": "Estimated portions",
+      "answer": "We already discussed this. It should be included in the calculation and labeled as an estimate."
+    },
+    {
+      "id": "CLIN-09",
+      "question": "Missing meal in a recorded day",
+      "answer": "Show partial totals and flag as an incomplete day."
+    },
+    {
+      "id": "CLIN-10",
+      "question": "Include incomplete days in average?",
+      "answer": "Exclude."
+    },
+    {
+      "id": "CLIN-11",
+      "question": "Ask whether blank meal was skipped or not recorded?",
+      "answer": "Yes."
+    },
+    {
+      "id": "CLIN-12",
+      "question": "Protein comparison and subsequent individual clinical assessment",
+      "answer": "Well, as I mentioned before, when we're calculating for protein, we want to see what their actual intake is versus what the reference is based on the protein calculations. Yes, cases should require individual clinical assessment after the fact because that is how we decide what their malnutrition status is."
+    }
+  ],
+  "reference_approvals": [
+    {
+      "topic": "Activity category",
+      "question": "Caregiver describes usual pre-admission activity; clinician confirms the category.",
+      "answer": "Option A"
+    },
+    {
+      "topic": "Macronutrient balance",
+      "question": "Approve carbohydrate 45–65%, protein 10–30%, fat 25–35% of daily energy for ages 4–18.",
+      "answer": "option a"
+    },
+    {
+      "topic": "Micronutrient references",
+      "question": "Approve iron 10/8 mg for ages 4–8/9–13 and 11 mg boys/15 mg girls at 14–18; folate 200/300/400 mcg DFE; B12 1.2/1.8/2.4 mcg across those age bands.",
+      "answer": "Yes."
+    },
+    {
+      "topic": "Energy equation",
+      "question": "Use 2023 DRI Estimated Energy Requirement equations for the study, with age, source sex category, height, measured weight and clinician-confirmed activity.",
+      "answer": "Yes, you may."
+    }
+  ],
+  "caregiver_messages": [
+    {
+      "topic": "Screening purpose",
+      "message": "We’re reviewing your child’s usual food and drink intake to screen for possible nutrition gaps that may affect recovery after surgery. One day’s food record is a starting point, but it cannot show whether your child’s nutritional needs are being met. We’ll ask about portions, supplements, growth measurements and relevant medical conditions before comparing their intake with appropriate nutrition references. This screening does not diagnose a deficiency or predict recovery time. If your child’s treating clinician considers laboratory testing necessary, that would be arranged separately from this study.",
+      "feedback": "Explain recovery-related screening, information needed and separate lab decisions.",
+      "status": "Accepted wording"
+    },
+    {
+      "topic": "Ask about portions",
+      "message": "About how much did your child eat? You can describe the amount in cups, tablespoons or grams. If you’re unsure, please tell us.",
+      "feedback": "Clinician: Yes, keep it.",
+      "status": "Accepted wording"
+    },
+    {
+      "topic": "Amount unknown",
+      "message": "That’s okay. We’ll mark the amount as unknown rather than guess. We may not be able to calculate a complete nutrient total for that day. If you provide other recorded days, we’ll use the available information to look for patterns and explain what remains uncertain.",
+      "feedback": "Use other days only when actually recorded; clinician accepted this clarification.",
+      "status": "Accepted wording"
+    },
+    {
+      "topic": "Possible intake gap",
+      "message": "Based on the food records available, your child’s intake of [nutrient] may be below the reference used for this screening. This finding alone does not diagnose a deficiency or mean testing is needed. Additional food records could help us understand their usual intake. Your child’s treating clinician can advise whether any follow-up is appropriate.",
+      "feedback": "Clinician requested calmer wording and context for limited records; accepted revision.",
+      "status": "Accepted wording"
+    },
+    {
+      "topic": "No gap identified",
+      "message": "Thus far, everything looks reassuring. However, just keep in mind that this is only a snapshot of their diet, not a full picture.",
+      "feedback": "Preserved clinician wording exactly. Use only when assessed nutrients show no gap and required input/reference checks pass; missing information must not silently produce a no-gap result.",
+      "status": "Accepted wording"
+    },
+    {
+      "topic": "Closing message",
+      "message": "Thank you for sharing your child’s food records. This screening helps us identify possible intake gaps relevant to recovery. Please let us know if there are any questions about the findings, and we can work with your clinician to address them.",
+      "feedback": "Clinician requested study-team contact and coordination. Human study-team wording; does not implement messaging, monitoring or automatic outreach.",
+      "status": "Accepted wording"
+    }
+  ],
+  "protein_rules": "data/references/protein_rules.json"
+}
