@@ -1,0 +1,27 @@
+# Credentials and private patient data
+.env
+.env.*
+!.env.example
+.python-runtime.local
+data/private/
+data/reviews/
+*.sqlite*
+*.db
+*.pem
+*.key
+# Local environments and generated files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.jupyter-runtime/
+tmp/
+*.log
+~$*
+.DS_Store
+Thumbs.db
+# Golden data, source archives, notebook and documentation are intentionally tracked.
