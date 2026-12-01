@@ -1,0 +1,7 @@
+{
+  "version": "pilot-v1",
+  "minimum_age_years": 4,
+  "maximum_age_exclusive": 19,
+  "application_mode": "offline_public_data_prototype",
+  "complete_clinical_assessments_enabled": false
+}

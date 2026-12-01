@@ -1,0 +1,16 @@
+[project]
+name = "nutrigaplookup"
+version = "0.1.0"
+description = "Evaluation-driven pediatric nutrition-gap course prototype"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "langgraph", "langchain", "langchain-openai", "openai", "langsmith",
+  "mcp", "pydantic", "pandas", "pyarrow", "scikit-learn",
+  "python-dotenv",
+]
+
+[dependency-groups]
+dev = ["pytest", "ipykernel", "nbclient", "nbformat"]
+
+[tool.uv]
+package = false
