@@ -1,0 +1,27 @@
+[
+  {
+    "case_id": "MASTER-NHANES-J-98221",
+    "status": "judge_flag_contradicted_by_saved_output",
+    "review_type": "code-and-source inspection, not human clinical calibration",
+    "judge_claim": "Report says iron was below reference on day 1.",
+    "actual_iron_findings": [
+      {
+        "id": "reference_IRON",
+        "text": "Iron: recorded daily average 13.67 mg/day; reference 11 mg/day; possible food-only gap 0.00 mg/day.",
+        "evidence_path": "assessment.reference_comparisons.2",
+        "source_url": "https://ods.od.nih.gov/factsheets/iron-consumer/"
+      }
+    ],
+    "actual_daily_iron": [
+      {
+        "day": 1,
+        "iron_mg": 11.6882
+      },
+      {
+        "day": 2,
+        "iron_mg": 15.64973
+      }
+    ],
+    "explanation": "No below-reference iron statement appears in the saved report. Original judge verdict is preserved; do not count this as a confirmed app factual error."
+  }
+]

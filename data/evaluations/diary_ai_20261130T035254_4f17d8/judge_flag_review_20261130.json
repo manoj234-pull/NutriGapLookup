@@ -1,0 +1,17 @@
+{
+  "review_date": "2026-11-30",
+  "human_calibration": false,
+  "original_scores_preserved": true,
+  "cases": [
+    {
+      "case_id": "MASTER-NHANES-J-100769",
+      "finding": "The daily protein percentage is in tool output but missing from the visible written report and mean-only macro table.",
+      "resolution": "Expose existing out-of-range daily macro calculations as required report findings. No new nutrition formula or patient data."
+    },
+    {
+      "case_id": "MASTER-NHANES-J-98221",
+      "finding": "Judge quoted a below-reference iron claim absent from the report; actual day 1 iron is 11.6882 mg versus 11 mg reference.",
+      "resolution": "Preserve raw verdict as a judge false flag. Keep the same judge prompt/model for a fair before/after comparison."
+    }
+  ]
+}

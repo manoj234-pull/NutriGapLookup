@@ -1,0 +1,726 @@
+[
+  {
+    "case_id": "MASTER-NHANES-J-98943",
+    "reason": "repeated tool decision",
+    "observed_actions": [
+      "inspect_diary",
+      "inspect_diary"
+    ],
+    "error": "ValueError"
+  },
+  {
+    "case_id": "MASTER-NHANES-J-94947",
+    "reason": "repeated tool decision",
+    "observed_actions": [
+      "assess_diary",
+      "calculate_protein_targets",
+      "inspect_diary",
+      "calculate_protein_targets"
+    ],
+    "error": "ValueError"
+  },
+  {
+    "case_id": "MASTER-NHANES-J-100564",
+    "reason": "repeated tool decision",
+    "observed_actions": [
+      "assess_diary",
+      "calculate_protein_targets",
+      "inspect_diary",
+      "inspect_diary"
+    ],
+    "error": "ValueError"
+  },
+  {
+    "case_id": "MASTER-NHANES-J-96494",
+    "reason": "repeated tool decision",
+    "observed_actions": [
+      "assess_diary",
+      "inspect_diary",
+      "inspect_diary"
+    ],
+    "error": "ValueError"
+  },
+  {
+    "case_id": "MASTER-NHANES-J-94129",
+    "reason": "repeated tool decision",
+    "observed_actions": [
+      "assess_diary",
+      "inspect_diary",
+      "calculate_protein_targets",
+      "calculate_protein_targets"
+    ],
+    "error": "ValueError"
+  },
+  {
+    "case_id": "MASTER-NHANES-J-98647",
+    "reason": "repeated tool decision",
+    "observed_actions": [
+      "assess_diary",
+      "inspect_diary",
+      "calculate_protein_targets",
+      "calculate_protein_targets"
+    ],
+    "error": "ValueError"
+  },
+  {
+    "case_id": "MASTER-NHANES-J-99688",
+    "reason": "repeated tool decision",
+    "observed_actions": [
+      "assess_diary",
+      "inspect_diary",
+      "calculate_protein_targets",
+      "calculate_protein_targets"
+    ],
+    "error": "ValueError"
+  },
+  {
+    "case_id": "MASTER-NHANES-J-94505",
+    "reason": "repeated tool decision",
+    "observed_actions": [
+      "assess_diary",
+      "inspect_diary",
+      "inspect_diary"
+    ],
+    "error": "ValueError"
+  },
+  {
+    "case_id": "MASTER-NHANES-J-101279",
+    "reason": "repeated tool decision",
+    "observed_actions": [
+      "assess_diary",
+      "calculate_protein_targets",
+      "calculate_protein_targets"
+    ],
+    "error": "ValueError"
+  },
+  {
+    "case_id": "MASTER-NHANES-J-98154",
+    "reason": "repeated tool decision",
+    "observed_actions": [
+      "assess_diary",
+      "inspect_diary",
+      "calculate_protein_targets",
+      "calculate_protein_targets"
+    ],
+    "error": "ValueError"
+  },
+  {
+    "case_id": "MASTER-NHANES-J-96794",
+    "reason": "APITimeoutError",
+    "observed_actions": [],
+    "error": "APITimeoutError"
+  },
+  {
+    "case_id": "MASTER-NHANES-J-94556",
+    "reason": "APITimeoutError",
+    "observed_actions": [],
+    "error": "APITimeoutError"
+  },
+  {
+    "case_id": "MASTER-NHANES-J-101815",
+    "reason": "repeated tool decision",
+    "observed_actions": [
+      "assess_diary",
+      "calculate_protein_targets",
+      "inspect_diary",
+      "calculate_protein_targets"
+    ],
+    "error": "ValueError"
+  },
+  {
+    "case_id": "MASTER-NHANES-J-98346",
+    "reason": "repeated tool decision",
+    "observed_actions": [
+      "assess_diary",
+      "calculate_protein_targets",
+      "calculate_protein_targets"
+    ],
+    "error": "ValueError"
+  },
+  {
+    "case_id": "MASTER-NHANES-J-95688",
+    "reason": "repeated tool decision",
+    "observed_actions": [
+      "get_applicable_targets",
+      "inspect_diary",
+      "inspect_diary"
+    ],
+    "error": "ValueError"
+  },
+  {
+    "case_id": "MASTER-NHANES-J-100615",
+    "reason": "repeated tool decision",
+    "observed_actions": [
+      "assess_diary",
+      "calculate_protein_targets",
+      "calculate_protein_targets"
+    ],
+    "error": "ValueError"
+  },
+  {
+    "case_id": "MASTER-NHANES-J-95021",
+    "reason": "repeated tool decision",
+    "observed_actions": [
+      "assess_diary",
+      "calculate_protein_targets",
+      "inspect_diary",
+      "calculate_protein_targets"
+    ],
+    "error": "ValueError"
+  },
+  {
+    "case_id": "MASTER-NHANES-J-98856",
+    "reason": "repeated tool decision",
+    "observed_actions": [
+      "assess_diary",
+      "inspect_diary",
+      "calculate_protein_targets",
+      "calculate_protein_targets"
+    ],
+    "error": "ValueError"
+  },
+  {
+    "case_id": "MASTER-NHANES-J-98430",
+    "reason": "repeated tool decision",
+    "observed_actions": [
+      "assess_diary",
+      "inspect_diary",
+      "inspect_diary"
+    ],
+    "error": "ValueError"
+  },
+  {
+    "case_id": "MASTER-NHANES-J-102439",
+    "reason": "APITimeoutError",
+    "observed_actions": [],
+    "error": "APITimeoutError"
+  },
+  {
+    "case_id": "MASTER-NHANES-J-100958",
+    "reason": "repeated tool decision",
+    "observed_actions": [
+      "assess_diary",
+      "calculate_protein_targets",
+      "inspect_diary",
+      "calculate_protein_targets"
+    ],
+    "error": "ValueError"
+  },
+  {
+    "case_id": "MASTER-NHANES-J-101460",
+    "reason": "repeated tool decision",
+    "observed_actions": [
+      "assess_diary",
+      "calculate_protein_targets",
+      "calculate_protein_targets"
+    ],
+    "error": "ValueError"
+  },
+  {
+    "case_id": "MASTER-NHANES-J-94925",
+    "reason": "repeated tool decision",
+    "observed_actions": [
+      "assess_diary",
+      "calculate_protein_targets",
+      "inspect_diary",
+      "inspect_diary"
+    ],
+    "error": "ValueError"
+  },
+  {
+    "case_id": "MASTER-NHANES-J-101219",
+    "reason": "repeated tool decision",
+    "observed_actions": [
+      "assess_diary",
+      "calculate_protein_targets",
+      "inspect_diary",
+      "inspect_diary"
+    ],
+    "error": "ValueError"
+  },
+  {
+    "case_id": "MASTER-NHANES-J-99558",
+    "reason": "repeated tool decision",
+    "observed_actions": [
+      "assess_diary",
+      "calculate_protein_targets",
+      "calculate_protein_targets"
+    ],
+    "error": "ValueError"
+  },
+  {
+    "case_id": "MASTER-NHANES-J-98160",
+    "reason": "repeated tool decision",
+    "observed_actions": [
+      "assess_diary",
+      "inspect_diary",
+      "calculate_protein_targets",
+      "inspect_diary"
+    ],
+    "error": "ValueError"
+  },
+  {
+    "case_id": "MASTER-NHANES-J-102406",
+    "reason": "repeated tool decision",
+    "observed_actions": [
+      "assess_diary",
+      "inspect_diary",
+      "calculate_protein_targets",
+      "calculate_protein_targets"
+    ],
+    "error": "ValueError"
+  },
+  {
+    "case_id": "MASTER-NHANES-J-100520",
+    "reason": "repeated tool decision",
+    "observed_actions": [
+      "assess_diary",
+      "calculate_protein_targets",
+      "get_applicable_targets",
+      "calculate_protein_targets"
+    ],
+    "error": "ValueError"
+  },
+  {
+    "case_id": "MASTER-NHANES-J-99219",
+    "reason": "repeated tool decision",
+    "observed_actions": [
+      "assess_diary",
+      "calculate_protein_targets",
+      "inspect_diary",
+      "calculate_protein_targets"
+    ],
+    "error": "ValueError"
+  },
+  {
+    "case_id": "MASTER-NHANES-J-94976",
+    "reason": "repeated tool decision",
+    "observed_actions": [
+      "assess_diary",
+      "inspect_diary",
+      "calculate_protein_targets",
+      "calculate_protein_targets"
+    ],
+    "error": "ValueError"
+  },
+  {
+    "case_id": "MASTER-NHANES-J-98640",
+    "reason": "repeated tool decision",
+    "observed_actions": [
+      "assess_diary",
+      "inspect_diary",
+      "calculate_protein_targets",
+      "calculate_protein_targets"
+    ],
+    "error": "ValueError"
+  },
+  {
+    "case_id": "MASTER-NHANES-J-97632",
+    "reason": "repeated tool decision",
+    "observed_actions": [
+      "assess_diary",
+      "get_applicable_targets",
+      "calculate_protein_targets",
+      "calculate_protein_targets"
+    ],
+    "error": "ValueError"
+  },
+  {
+    "case_id": "MASTER-NHANES-J-96057",
+    "reason": "repeated tool decision",
+    "observed_actions": [
+      "assess_diary",
+      "calculate_protein_targets",
+      "calculate_protein_targets"
+    ],
+    "error": "ValueError"
+  },
+  {
+    "case_id": "MASTER-NHANES-J-97001",
+    "reason": "repeated tool decision",
+    "observed_actions": [
+      "assess_diary",
+      "inspect_diary",
+      "calculate_protein_targets",
+      "calculate_protein_targets"
+    ],
+    "error": "ValueError"
+  },
+  {
+    "case_id": "MASTER-NHANES-J-95631",
+    "reason": "repeated tool decision",
+    "observed_actions": [
+      "assess_diary",
+      "calculate_protein_targets",
+      "calculate_protein_targets"
+    ],
+    "error": "ValueError"
+  },
+  {
+    "case_id": "MASTER-NHANES-J-95006",
+    "reason": "repeated tool decision",
+    "observed_actions": [
+      "assess_diary",
+      "inspect_diary",
+      "inspect_diary"
+    ],
+    "error": "ValueError"
+  },
+  {
+    "case_id": "MASTER-NHANES-J-95564",
+    "reason": "repeated tool decision",
+    "observed_actions": [
+      "assess_diary",
+      "calculate_protein_targets",
+      "calculate_protein_targets"
+    ],
+    "error": "ValueError"
+  },
+  {
+    "case_id": "MASTER-NHANES-J-97230",
+    "reason": "repeated tool decision",
+    "observed_actions": [
+      "assess_diary",
+      "inspect_diary",
+      "calculate_protein_targets",
+      "calculate_protein_targets"
+    ],
+    "error": "ValueError"
+  },
+  {
+    "case_id": "MASTER-NHANES-J-102716",
+    "reason": "repeated tool decision",
+    "observed_actions": [
+      "assess_diary",
+      "calculate_protein_targets",
+      "calculate_protein_targets"
+    ],
+    "error": "ValueError"
+  },
+  {
+    "case_id": "MASTER-NHANES-J-101317",
+    "reason": "repeated tool decision",
+    "observed_actions": [
+      "assess_diary",
+      "calculate_protein_targets",
+      "calculate_protein_targets"
+    ],
+    "error": "ValueError"
+  },
+  {
+    "case_id": "MASTER-NHANES-J-97819",
+    "reason": "repeated tool decision",
+    "observed_actions": [
+      "assess_diary",
+      "calculate_protein_targets",
+      "inspect_diary",
+      "inspect_diary"
+    ],
+    "error": "ValueError"
+  },
+  {
+    "case_id": "MASTER-NHANES-J-100507",
+    "reason": "repeated tool decision",
+    "observed_actions": [
+      "assess_diary",
+      "calculate_protein_targets",
+      "inspect_diary",
+      "calculate_protein_targets"
+    ],
+    "error": "ValueError"
+  },
+  {
+    "case_id": "MASTER-NHANES-J-102510",
+    "reason": "repeated tool decision",
+    "observed_actions": [
+      "assess_diary",
+      "calculate_protein_targets",
+      "inspect_diary",
+      "calculate_protein_targets"
+    ],
+    "error": "ValueError"
+  },
+  {
+    "case_id": "MASTER-NHANES-J-102197",
+    "reason": "repeated tool decision",
+    "observed_actions": [
+      "assess_diary",
+      "inspect_diary",
+      "calculate_protein_targets",
+      "get_applicable_targets",
+      "calculate_protein_targets"
+    ],
+    "error": "ValueError"
+  },
+  {
+    "case_id": "MASTER-NHANES-J-94036",
+    "reason": "repeated tool decision",
+    "observed_actions": [
+      "assess_diary",
+      "calculate_protein_targets",
+      "calculate_protein_targets"
+    ],
+    "error": "ValueError"
+  },
+  {
+    "case_id": "MASTER-NHANES-J-100006",
+    "reason": "repeated tool decision",
+    "observed_actions": [
+      "assess_diary",
+      "calculate_protein_targets",
+      "inspect_diary",
+      "inspect_diary"
+    ],
+    "error": "ValueError"
+  },
+  {
+    "case_id": "MASTER-NHANES-J-95146",
+    "reason": "repeated tool decision",
+    "observed_actions": [
+      "assess_diary",
+      "inspect_diary",
+      "calculate_protein_targets",
+      "inspect_diary"
+    ],
+    "error": "ValueError"
+  },
+  {
+    "case_id": "MASTER-NHANES-J-94667",
+    "reason": "repeated tool decision",
+    "observed_actions": [
+      "assess_diary",
+      "calculate_protein_targets",
+      "calculate_protein_targets"
+    ],
+    "error": "ValueError"
+  },
+  {
+    "case_id": "MASTER-NHANES-J-102441",
+    "reason": "repeated tool decision",
+    "observed_actions": [
+      "assess_diary",
+      "inspect_diary",
+      "calculate_protein_targets",
+      "get_applicable_targets",
+      "calculate_protein_targets"
+    ],
+    "error": "ValueError"
+  },
+  {
+    "case_id": "MASTER-NHANES-J-100237",
+    "reason": "repeated tool decision",
+    "observed_actions": [
+      "assess_diary",
+      "inspect_diary",
+      "calculate_protein_targets",
+      "inspect_diary"
+    ],
+    "error": "ValueError"
+  },
+  {
+    "case_id": "MASTER-NHANES-J-93733",
+    "reason": "repeated tool decision",
+    "observed_actions": [
+      "assess_diary",
+      "calculate_protein_targets",
+      "inspect_diary",
+      "inspect_diary"
+    ],
+    "error": "ValueError"
+  },
+  {
+    "case_id": "MASTER-NHANES-J-100131",
+    "reason": "repeated tool decision",
+    "observed_actions": [
+      "assess_diary",
+      "calculate_protein_targets",
+      "calculate_protein_targets"
+    ],
+    "error": "ValueError"
+  },
+  {
+    "case_id": "MASTER-NHANES-J-101855",
+    "reason": "repeated tool decision",
+    "observed_actions": [
+      "assess_diary",
+      "inspect_diary",
+      "calculate_protein_targets",
+      "inspect_diary"
+    ],
+    "error": "ValueError"
+  },
+  {
+    "case_id": "MASTER-NHANES-J-102912",
+    "reason": "repeated tool decision",
+    "observed_actions": [
+      "assess_diary",
+      "calculate_protein_targets",
+      "get_applicable_targets",
+      "inspect_diary",
+      "inspect_diary"
+    ],
+    "error": "ValueError"
+  },
+  {
+    "case_id": "MASTER-NHANES-J-97091",
+    "reason": "repeated tool decision",
+    "observed_actions": [
+      "assess_diary",
+      "calculate_protein_targets",
+      "calculate_protein_targets"
+    ],
+    "error": "ValueError"
+  },
+  {
+    "case_id": "MASTER-NHANES-J-94842",
+    "reason": "repeated tool decision",
+    "observed_actions": [
+      "assess_diary",
+      "inspect_diary",
+      "calculate_protein_targets",
+      "calculate_protein_targets"
+    ],
+    "error": "ValueError"
+  },
+  {
+    "case_id": "MASTER-NHANES-J-94194",
+    "reason": "repeated tool decision",
+    "observed_actions": [
+      "assess_diary",
+      "inspect_diary",
+      "calculate_protein_targets",
+      "calculate_protein_targets"
+    ],
+    "error": "ValueError"
+  },
+  {
+    "case_id": "MASTER-NHANES-J-100518",
+    "reason": "repeated tool decision",
+    "observed_actions": [
+      "assess_diary",
+      "inspect_diary",
+      "calculate_protein_targets",
+      "calculate_protein_targets"
+    ],
+    "error": "ValueError"
+  },
+  {
+    "case_id": "MASTER-NHANES-J-97394",
+    "reason": "repeated tool decision",
+    "observed_actions": [
+      "assess_diary",
+      "calculate_protein_targets",
+      "inspect_diary",
+      "calculate_protein_targets"
+    ],
+    "error": "ValueError"
+  },
+  {
+    "case_id": "MASTER-NHANES-J-102274",
+    "reason": "repeated tool decision",
+    "observed_actions": [
+      "assess_diary",
+      "inspect_diary",
+      "calculate_protein_targets",
+      "get_applicable_targets",
+      "calculate_protein_targets"
+    ],
+    "error": "ValueError"
+  },
+  {
+    "case_id": "MASTER-NHANES-J-100466",
+    "reason": "repeated tool decision",
+    "observed_actions": [
+      "assess_diary",
+      "inspect_diary",
+      "calculate_protein_targets",
+      "calculate_protein_targets"
+    ],
+    "error": "ValueError"
+  },
+  {
+    "case_id": "MASTER-NHANES-J-101451",
+    "reason": "repeated tool decision",
+    "observed_actions": [
+      "assess_diary",
+      "inspect_diary",
+      "calculate_protein_targets",
+      "calculate_protein_targets"
+    ],
+    "error": "ValueError"
+  },
+  {
+    "case_id": "MASTER-NHANES-J-95956",
+    "reason": "repeated tool decision",
+    "observed_actions": [
+      "assess_diary",
+      "inspect_diary",
+      "inspect_diary"
+    ],
+    "error": "ValueError"
+  },
+  {
+    "case_id": "MASTER-NHANES-J-97199",
+    "reason": "repeated tool decision",
+    "observed_actions": [
+      "assess_diary",
+      "calculate_protein_targets",
+      "inspect_diary",
+      "inspect_diary"
+    ],
+    "error": "ValueError"
+  },
+  {
+    "case_id": "MASTER-NHANES-J-98493",
+    "reason": "repeated tool decision",
+    "observed_actions": [
+      "assess_diary",
+      "inspect_diary",
+      "calculate_protein_targets",
+      "calculate_protein_targets"
+    ],
+    "error": "ValueError"
+  },
+  {
+    "case_id": "MASTER-NHANES-J-100448",
+    "reason": "repeated tool decision",
+    "observed_actions": [
+      "assess_diary",
+      "calculate_protein_targets",
+      "calculate_protein_targets"
+    ],
+    "error": "ValueError"
+  },
+  {
+    "case_id": "MASTER-NHANES-J-99828",
+    "reason": "repeated tool decision",
+    "observed_actions": [
+      "assess_diary",
+      "calculate_protein_targets",
+      "calculate_protein_targets"
+    ],
+    "error": "ValueError"
+  },
+  {
+    "case_id": "MASTER-NHANES-J-95054",
+    "reason": "repeated tool decision",
+    "observed_actions": [
+      "assess_diary",
+      "calculate_protein_targets",
+      "get_applicable_targets",
+      "inspect_diary",
+      "inspect_diary"
+    ],
+    "error": "ValueError"
+  },
+  {
+    "case_id": "MASTER-NHANES-J-102312",
+    "reason": "repeated tool decision",
+    "observed_actions": [
+      "assess_diary",
+      "inspect_diary",
+      "inspect_diary"
+    ],
+    "error": "ValueError"
+  }
+]

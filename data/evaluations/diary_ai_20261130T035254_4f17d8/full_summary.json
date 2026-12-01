@@ -1,0 +1,51 @@
+{
+  "requested": 300,
+  "completed": 300,
+  "passed": 231,
+  "accuracy_percent": 77.0,
+  "accuracy_formula": "(231 correct / 300 requested) x 100",
+  "metric_scope": "Current model-directed backend after food entry; numerical/reference/report checks, not clinical or general routing accuracy.",
+  "classification_note": "This source set supplies comparison cases; no claim of balanced routing precision/recall.",
+  "mean_latency_ms": 3970.036694999629,
+  "total_tokens": null,
+  "model_calls": 1485,
+  "survey_agreement_cases": 0,
+  "judge_calibration_executed": false,
+  "gold_changed": false,
+  "judge_evaluation": {
+    "requested": 300,
+    "judged": 231,
+    "passed": 229,
+    "errors": 69,
+    "pass_rate_percent": 99.13419913419914,
+    "passed_of_requested_percent": 76.33333333333333,
+    "metric_scope": "Uncalibrated LLM opinion, not calculation accuracy or clinical approval.",
+    "calibrated": false,
+    "mean_latency_ms": 1964.1815969976597,
+    "total_tokens": 2666987,
+    "criteria_pass_percent": {
+      "relevant": 100.0,
+      "supported": 99.56709956709956,
+      "complete": 99.56709956709956
+    },
+    "results_folder": "data\\evaluations\\diary_ai_20261130T035254_4f17d8\\judge_20261130T041246_4511a5"
+  },
+  "complete_judge_evaluation": {
+    "requested": 300,
+    "judged": 300,
+    "passed": 229,
+    "errors": 0,
+    "pass_rate_percent": 76.33333333333333,
+    "passed_of_requested_percent": 76.33333333333333,
+    "metric_scope": "Uncalibrated LLM opinion, not calculation accuracy or clinical approval.",
+    "calibrated": false,
+    "mean_latency_ms": 2333.2225046663857,
+    "total_tokens": 2914574,
+    "criteria_pass_percent": {
+      "relevant": 77.0,
+      "supported": 76.66666666666667,
+      "complete": 76.66666666666667
+    },
+    "results_folder": "data\\evaluations\\diary_ai_20261130T035254_4f17d8\\judge_20261130T044542_all_cases_7ba98f"
+  }
+}

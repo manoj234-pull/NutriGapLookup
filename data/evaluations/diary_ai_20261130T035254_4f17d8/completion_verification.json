@@ -1,0 +1,10 @@
+{
+  "ai_cases": 300,
+  "judge_cases": 300,
+  "ai_passed": 231,
+  "judge_passed_raw": 229,
+  "golden_files_unchanged": 15,
+  "run_code_hashes_match": true,
+  "notebook_outputs_saved": true,
+  "published": false
+}
